@@ -1,0 +1,32 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Lão Hạc",
+      "author": "Nam Cao",
+      "year": 1943,
+      "category": "Truyện ngắn"
+    },
+    {
+      "id": 2,
+      "title": "Đất Nước",
+      "author": "Nguyễn Khoa Điềm",
+      "year": 1980,
+      "category": "Thơ"
+    },
+    {
+      "id": 3,
+      "title": "Chiếc thuyền ngoài xa",
+      "author": "Nguyễn Minh Châu",
+      "year": 1983,
+      "category": "Truyện ngắn"
+    },
+    {
+      "id": 4,
+      "title": "Tắt đèn",
+      "author": "Ngô Tất Tố",
+      "year": 1939,
+      "category": "Tiểu thuyết"
+    }
+  ]
+}
